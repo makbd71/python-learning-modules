@@ -44,6 +44,6 @@ Python, Google Colab, pandas, NumPy, matplotlib, Beautiful Soup, requests
 
 ## Where I used these skills
 
-- [Supply Chain Analysis (Python ETL)](https://github.com/makbd71/SupplyChainAnalysis_Python_ETL)
-- [US E-Commerce Intelligence Pipeline](https://github.com/makbd71/U.S._E-Commerce_Intelligence_Pipeline)
-- [MyFinTrack](https://github.com/makbd71/MyFinTrack)
+- [Supply Chain Analysis (Python ETL)](https://github.com/makbd71/supply-chain-analysis-python-etl)
+- [US E-Commerce Intelligence Pipeline](https://github.com/makbd71/us-ecommerce-intelligence-pipeline)
+- [MyFinTrack](https://github.com/makbd71/myfintrack)
